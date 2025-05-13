@@ -1,4 +1,6 @@
 spring:
+  profiles:
+    active: @spring.profiles.active@
   application:
     name: gateway
   # ===================================================================
@@ -16,14 +18,6 @@ spring:
     default-property-inclusion: non_null
     serialization:
       write-dates-as-timestamps: false
-  # ===================================================================
-  # Datasource configuration
-  # ===================================================================
-  datasource:
-    url: jdbc:postgresql://localhost:5432/db-gateway
-    driver-class-name: org.postgresql.Driver
-    username: postgres
-    password: mysecretpassword
   jpa:
     hibernate:
       ddl-auto: create-drop
