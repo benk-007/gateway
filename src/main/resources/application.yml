@@ -75,6 +75,13 @@ spring:
           filters:
             - RewritePath=/guestMgtApi/(?<path>.*), /$\{path}
             - RemoveRequestHeader= Cookie,Set-Cookie
+        - id: task
+          uri: lb://task
+          predicates:
+            - Path=/taskMgtApi/**
+          filters:
+            - RewritePath=/taskMgtApi/(?<path>.*), /$\{path}
+            - RemoveRequestHeader= Cookie,Set-Cookie
 # ===================================================================
 # Monitoring & Traceability configuration
 # ===================================================================
