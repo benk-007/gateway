@@ -89,6 +89,13 @@ spring:
           filters:
             - RewritePath=/rateMgtApi/(?<path>.*), /$\{path}
             - RemoveRequestHeader= Cookie,Set-Cookie
+        - id: booking
+          uri: lb://booking
+          predicates:
+            - Path=/bookingMgtApi/**
+          filters:
+            - RewritePath=/bookingMgtApi/(?<path>.*), /$\{path}
+            - RemoveRequestHeader= Cookie,Set-Cookie
 # ===================================================================
 # Monitoring & Traceability configuration
 # ===================================================================
