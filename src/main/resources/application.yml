@@ -109,9 +109,5 @@ management:
       show-details: always
       probes:
         enabled: true
-#    defer-datasource-initialization: true
-#  sql:
-#    init:
-#      mode: always
-#      schema-locations: classpath*:scripts/schema.sql
+
 
